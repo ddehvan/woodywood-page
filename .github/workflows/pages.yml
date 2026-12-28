@@ -34,6 +34,7 @@ jobs:
             test -n "$d"
             cp -a "$(dirname "$d")/." site/
           fi
+          cp woody-guide-fa.html site/
           ls -la site
       - uses: actions/upload-pages-artifact@v3
         with:
